@@ -8,17 +8,24 @@ const FormControl = () => {
     const handleFormData=(e)=>{
     e.preventDefault();
     console.log('Submitted');
+    if(password.length<6){
+        setError('Insufficient number of Character')
+    }
+    else{
+        setError('')
+    }
     }
     const handlePasswordChange=(e)=>{
         console.log(e.target.value);
-        setPassword(e.target.value);
-     if(password.length < 6)
-     {
-       setError('Insufficient length of password')
-     }
-          else{
-        setError('')
-     }
+        setPassword(e.target.value);   
+
+    //  if(password.length < 6)
+    //  {
+    //    setError('Insufficient length of password')
+    //  }
+    //       else{
+    //     setError('')
+    //  }
 
     }
 
